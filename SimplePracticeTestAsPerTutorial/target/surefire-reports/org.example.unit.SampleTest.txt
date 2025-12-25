@@ -1,0 +1,45 @@
+-------------------------------------------------------------------------------
+Test set: org.example.unit.SampleTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 40.29 s <<< FAILURE! -- in org.example.unit.SampleTest
+org.example.unit.SampleTest.testFirstPage -- Time elapsed: 40.26 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("[data-test='category-01KD9Y22X3WBTHVN7KEZAWF3AD']")
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.FrameImpl.isCheckedImpl(FrameImpl.java:525)
+	at com.microsoft.playwright.impl.FrameImpl.isChecked(FrameImpl.java:516)
+	at com.microsoft.playwright.impl.LocatorImpl.isChecked(LocatorImpl.java:407)
+	at com.microsoft.playwright.Locator.isChecked(Locator.java:4009)
+	at org.example.unit.SampleTest.testFirstPage(SampleTest.java:45)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\anirb\AppData\Local\Temp\playwright-java-8419430609695273862\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("[data-test='category-01KD9Y22X3WBTHVN7KEZAWF3AD']")
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 10 more
+
